@@ -41,7 +41,7 @@ dependencies:
   dart_either: ^1.0.0
   flutter_bloc_pattern: ^2.3.0
   flutter_provider: ^2.1.0
-  built_collection: ^5.1.1
+  built_collection: ^6.0.0
   disposebag: ^1.5.1
 
 dev_dependencies:
